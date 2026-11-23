@@ -332,6 +332,7 @@ export default {
       matchTimeOption: fixtureTimeOptions,
       matchRoundOption: [
         { text: 'Round', value: 'round' },
+        { text: 'Quarter', value: 'quarter' },
         { text: 'Semi', value: 'semi' },
         { text: 'Final', value: 'final' },
         { text: 'Pool A Round', value: 'pool_a_round' },
@@ -346,6 +347,10 @@ export default {
         { text: 'Pool B Grand Final', value: 'pool_b_grand_final' },
         { text: 'Pool C Grand Final', value: 'pool_c_grand_final' },
         { text: 'Pool D Grand Final', value: 'pool_d_grand_final' },
+        { text: 'Pool-E', value: 'pool_e' },
+        { text: 'Pool-E Round', value: 'pool_e_round' },
+        { text: 'Pool-E Semi', value: 'pool_e_semi' },
+        { text: 'Pool-E Final', value: 'pool_e_final' },
       ],
       rules: [ value => !!value || 'Required' ],
       matchCache: {},
